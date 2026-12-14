@@ -1,0 +1,35 @@
+[
+  {
+    "name": "scicode-verified",
+    "url": "https://github.com/flyingwagner/scicode-verified",
+    "commit": "a7b0a308b99cb010e51bfdee535059c3ebe5e8b0",
+    "license": "Apache-2.0",
+    "files": {
+      "analysis/defects.json": "756e97cd50cca2cac0d6d2eb4f3e817fd6794f21a9b57647c220e830f69c9a2a"
+    },
+    "role": "defects (gold)",
+    "retrieved": "2026-12-14"
+  },
+  {
+    "name": "utboost",
+    "url": "https://github.com/CUHK-Shenzhen-SE/UTBoost",
+    "commit": "4f32782517f23940d3ede8cd1f250667873cc0c6",
+    "license": "MIT",
+    "files": {
+      "assets/useful_scripts/augTest.json": "66cc8846b3e7585853ef57deb39b1698acf4ad17d83c740968e0517fb9e46619",
+      "update_SWE_Bench/updated_parser_test_instance_dict.json": "34ca5117b5a0a3bcae67a35b91433038065a18799144a77d09678c5d797bfd71",
+      "update_SWE_Bench/updated_parser_test_instance_dict_verified.json": "8ce30723c93565f90c8cd40c38b7b49e14d73d57c685b2b87837533dcd1bbf0c"
+    },
+    "role": "defects (gold: augmented tests; silver: parser annotation changes)",
+    "retrieved": "2026-12-14"
+  },
+  {
+    "name": "swebench-experiments",
+    "url": "https://github.com/SWE-bench/experiments",
+    "commit": "40f164d5b8f1d249bf95a6df8b74b577fd8e519d",
+    "license": "see repository",
+    "files": {},
+    "role": "task universes and per-submission resolved sets (no defects)",
+    "retrieved": "2026-12-14"
+  }
+]

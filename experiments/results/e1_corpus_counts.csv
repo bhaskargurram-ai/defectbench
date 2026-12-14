@@ -1,0 +1,9 @@
+benchmark,evidence_tier,defect_class,direction,records
+SWE-bench,E3,evaluation,accepts_invalid,36
+SWE-bench,S,evaluation,unknown,435
+SciCode,E3,instruction,rejects_valid,133
+SciCode,E3,instruction,neutral,59
+SciCode,E3,evaluation,rejects_valid,52
+SciCode,E3,evaluation,accepts_invalid,8
+SciCode,E3,ground_truth,rejects_valid,7
+SciCode,E3,evaluation,neutral,5

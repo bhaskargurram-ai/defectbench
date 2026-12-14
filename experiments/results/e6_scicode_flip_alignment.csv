@@ -1,0 +1,6 @@
+model,orig_score,corrected_score,steps_fail_to_pass,of_which_have_record,share_with_record_pct,steps_with_record,of_which_flipped,share_flipped_pct
+gpt-5.5,160/287,273/287,115,98,85.2,156,98,62.8
+gemini-flash,165/287,279/287,115,94,81.7,156,94,60.3
+opus-4.8,152/287,265/287,118,89,75.4,156,89,57.1
+glm-5.2,144/287,242/287,113,89,78.8,156,89,57.1
+union of 4 models,,,164,123,75.0,156,123,78.8

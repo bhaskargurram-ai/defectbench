@@ -1,0 +1,14 @@
+{
+  "schema_version": "0.1.0",
+  "defects": 735,
+  "gold": 300,
+  "silver": 435,
+  "clean_tasks": 474,
+  "by_benchmark_tier": {
+    "SWE-bench|E3": 36,
+    "SWE-bench|S": 435,
+    "SciCode|E3": 264
+  },
+  "verified_universe": 500,
+  "lite_universe": 300
+}
